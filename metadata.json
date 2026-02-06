@@ -1,0 +1,7 @@
+{
+  "name": "Supriya Books - Neighborhood Bookstore",
+  "description": "A modern, simple bookstore website featuring categorized stock, shop location grounding, and an admin dashboard for stock management.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
